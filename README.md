@@ -31,6 +31,7 @@ and learns new technologies.
 
 ### 🌍 Open Source Contributions
 
+- **Django REST framework** - Added supprot `violation_error_code` and `violation_error_message` from `UniqueConstraint` ([PR #9766](https://github.com/encode/django-rest-framework/pull/9766))
 - **Litestar** — Added support for custom JWT headers in `Token.encode()` ([PR #4192](https://github.com/litestar-org/litestar/pull/4192))  
 - **logic_processes_layer** — Added support for nested paths in `ProcessAttr` ([PR #25](https://github.com/GefMar/logic_processes_layer/pull/25))  
 - **logic_processes_layer** — Added tests and updated documentation ([PR #27](https://github.com/GefMar/logic_processes_layer/pull/27))  
