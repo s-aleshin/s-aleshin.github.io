@@ -10,7 +10,7 @@ Backend Developer with an engineering background and a curiosity about how thing
 
 ### 🛠 Tech Stack
 
-![Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=python,django,litestar,postgres,mysql,celery,rabbitmq,kafka,sqlalchemy,redis,grpc,docker,azure,git,sentry&perline=5)
+![Tech Stack](https://skillicons.dev/icons?i=py,django,fastapi,postgresql,mysql,rabbitmq,kafka,redis,docker,azure,sentry&&perline=15)
 
 ---
 
